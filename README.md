@@ -1,16 +1,29 @@
-## Hi there 👋
+<p align="center"><img src="assets/banner.svg" width="100%" alt="m3nt41, things built out of curiosity"></p>
 
-<!--
-**m3nt41/m3nt41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm from Costa Rica. I like exploring technology, experimenting with AI and turning random ideas into things that actually work.
 
-Here are some ideas to get you started:
+I don't really fit into a specific box. I just enjoy figuring things out, building tools and seeing how far an idea can go.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm exploring
+
+- AI tools and creative workflows
+- Web experiences and visual editors
+- Automation and experimentation
+- Generative visuals and motion
+- Random ideas that turn into real projects
+
+### Projects
+
+| [**WebEdiThor**](https://webedithor.m3nt41.com) | [**m3nt41.com**](https://m3nt41.com) |
+|:--|:--|
+| A free visual landing page editor that runs directly in your browser. | My corner of the internet. |
+
+---
+
+<div align="center">
+
+[Website](https://m3nt41.com) · [YouTube](https://www.youtube.com/@m3nt41puntocom) · [Instagram](https://www.instagram.com/m3nt41.web) · [Agensi](https://www.agensi.io/creators/m3nt41)
+
+<sub>Just curious. Always experimenting.</sub>
+
+</div>
