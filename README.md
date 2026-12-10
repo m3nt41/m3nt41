@@ -22,7 +22,7 @@ I don't really fit into a specific box. I just enjoy figuring things out, buildi
 
 <div align="center">
 
-[Website](https://m3nt41.com) · [YouTube](https://www.youtube.com/@m3nt41puntocom) · [Instagram](https://www.instagram.com/m3nt41.web) · [Agensi](https://www.agensi.io/creators/m3nt41)
+[Website](https://m3nt41.com) · [YouTube](https://www.youtube.com/@m3nt41puntocom) · [Instagram](https://www.instagram.com/m3nt41.web)
 
 <sub>Just curious. Always experimenting.</sub>
 
